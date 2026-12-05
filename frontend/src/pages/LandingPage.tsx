@@ -503,7 +503,7 @@ export default function LandingPage() {
             </div>
           </div>
           <div className="mt-10 pt-6 border-t border-gray-100 text-center text-xs text-gray-400">
-            &copy; {new Date().getFullYear()} Finio. All rights reserved. | 京ICP备XXXXXXXX号
+            &copy; {new Date().getFullYear()} Finio. All rights reserved.
           </div>
         </div>
       </footer>
